@@ -1,0 +1,223 @@
+* { 
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{ 
+    font-family: "Roboto", sans-serif;
+    color: #D9E5E3;
+    
+}
+
+.bkg{ 
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1; /*Deixa o background de fundo, então tudo fica na frente, deixo ele no topo e alinhado a esquerda
+    e cobrindo todo viewwidth e viewheight da página
+    */
+    background-color: #21182B;
+}
+
+.bkg img { 
+    width: 100%;
+    height: 100%;
+    opacity: 0.03;
+    filter: blur(15px);
+}
+
+
+
+.ul_lista{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 73px;
+    justify-content: center;
+    gap: 158px;
+    
+}
+
+.ul_lista li{ 
+    list-style: none;
+
+}
+
+.ul_lista li a{
+    color: #D9E5E3;
+    text-decoration: none;
+    
+}
+
+
+.ul_lista li a:hover{
+    color: #B275F0;
+}
+
+.ul_lista li a:active{
+    color: #8523E7;
+}
+
+.Sobre_mim { 
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 222px;
+}
+
+.sobre_mim_texto { 
+    display: flex;
+    flex-direction: column;
+    margin-right: 19px;
+}
+
+.sobre_mim_texto h1 { 
+    font-family: "Fontdiner Swanky", serif;
+    font-size: 72px;
+}
+
+.sobre_mim_texto p {
+    font-size: 20px;
+    line-height: 130%;
+    font-weight: 400;
+ }
+
+
+ /*Estilo da formação!**/
+.formacao { 
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 222px;
+}
+
+.formacao_texto { 
+    display: flex;
+    flex-direction: column;
+    margin-right: 19px;
+}
+
+.formacao_texto h1 { 
+    font-family: "Fontdiner Swanky", serif;
+    font-size: 72px;
+}
+
+.formacao_texto p {
+    font-size: 20px;
+    line-height: 130%;
+    font-weight: 400;
+ }
+
+ /*Estilo do portifolio!**/
+ .portifolio { 
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    margin-top: 222px;
+}
+
+.portifolio_texto { 
+    display: flex;
+    flex-direction: column;
+    margin-right: 19px;
+}
+
+.portifolio_texto h1 { 
+    font-family: "Fontdiner Swanky", serif;
+    font-size: 72px;
+}
+
+.portifolio_texto p {
+    font-size: 20px;
+    line-height: 130%;
+    font-weight: 400;
+ }
+
+
+
+ /*Estilizar o contato em css*/
+
+ main{ 
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+    
+ }
+
+ main h2 { 
+    margin-top: 180px;
+    color: #d9e5e4;
+ }
+
+ form { 
+    margin-top: 40px;
+    height: 500px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+ form div{ 
+    padding-bottom: 10px;
+    width: 100%;
+ }
+
+ div input{ 
+    height: 30px;
+    width: 100%;
+    border-radius: 4px;
+    background-color: #D9E5E3;
+    font-size: 15px;
+    outline: none;
+    padding-left: 5px;
+ }
+
+div input::placeholder{ 
+    padding-left: 2px;
+    color: #21182B;
+}
+
+ div span{
+    display: none;
+    color: #E04941;
+    margin-top: 5px;
+ }
+
+ textarea { 
+    padding-top: 5px;
+    padding-left: 5px;
+    font-size: 15px;
+    width: 100%;
+    border-radius: 4px;
+    color: #21182B;
+    background-color: #D9E5E3;
+ }
+
+button{ 
+    height: 60px;
+    width: 400px;
+    letter-spacing: 2px;
+    font-family:"Roboto", sans-serif;
+    font-size: large;
+    font-weight: 700;
+    color:#21182B;
+    border-radius: 10px;
+}
+
+button:hover{ 
+    background-color: #D9E5E3;
+    transition: 0.5s;
+}
+
+button:active{ 
+    background-color:#8523E7;
+    transition: 0.2s;
+}
